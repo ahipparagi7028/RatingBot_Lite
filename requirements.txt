@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+joblib
+nltk
+numpy
+xgboost==1.8.5
+lightgbm==3.3.5
